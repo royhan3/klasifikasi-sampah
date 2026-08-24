@@ -1,0 +1,4 @@
+{"ts":"2026-07-02T11:36:22.947Z","cmd":"newtab","args":"--json","origin":"about:blank","durationMs":48,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-02T11:36:23.061Z","cmd":"load-html","args":"--from-file /tmp/make-pdf-browse-17419-64a158178d73.json","origin":"about:blank","durationMs":22,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-02T11:36:26.320Z","cmd":"pdf","args":"/Users/royhanmalik/klasifikasi-sampah/LAPORAN.pdf --format letter --margin-top 1in --margin-right 1in --margin-bottom 1in --margin-left 1in --tagged --outline --toc","origin":"about:blank","durationMs":3171,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-02T11:36:26.403Z","cmd":"closetab","args":"2","origin":"about:blank","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
